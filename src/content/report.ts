@@ -138,10 +138,10 @@ export const letter: SubmittalLetter = {
   ],
   salutation: 'Dear Co-op Advisor,',
   body: [
-    'This website serves as a portfolio of my four co-op work terms, completed between 2024 and 2026. It brings together my experiences, accomplishments, and reflections from each placement in one place.',
-    'The website is organized into individual work term reports, allowing each placement to be explored separately. Each report covers the responsibilities I held, the work I contributed to, the goals I established, and the progress I made throughout the term. Beyond documenting my experiences, the portfolio provides an opportunity to reflect on how my skills, understanding, and professional development have evolved throughout my co-op journey.',
-    'The website also includes a comparative reflection across all four placements, highlighting recurring goals, lessons learned, and areas where I experienced challenges or fell short of my initial expectations. These reflections are intended to provide a broader perspective on my development across multiple work environments.',
-    'The portfolio has been designed to present my co-op experience in a clear, accessible, and organized format while providing a comprehensive record of my work term learning and professional growth.'
+    'Please accept this portfolio of my four co-op work terms, completed between 2024 and 2026. It documents the software I delivered, the engineering responsibilities I took on and the progress recorded against my learning goals.',
+    'Each placement has its own report covering the employer, my role, the application or platform I worked on and the goals established for the term. The technical descriptions connect implementation decisions to the people and business processes they supported.',
+    'The cross-term comparison follows recurring goals in coding, problem solving, collaboration and time management. It retains the recorded outcomes, including partial assessments, and examines how my approach changed as I took on more independent work.',
+    'Together, these reports trace my development from delivering a customer support application to owning full-stack systems and building AI workflows with explicit approval and verification controls.'
   ],
   closing: 'Sincerely,',
   signatory: 'Adeoluwa Jason Ojulari',
@@ -161,11 +161,11 @@ export interface Introduction {
 
 export const introduction: Introduction = {
   lead:
-    'I arrived at Guelph very young, took a first internship at nineteen with no real idea what I was doing, and four work terms later the systems I write run in production.',
+    'Over four work terms, I took on progressively greater ownership of software, from a customer support application to a supply chain platform and AI agents handling business requests.',
   body: [
     'Across the four terms, I delivered a protected customer support application at RAA I.T. in summer 2024, conferencing features and website improvements at JREN Energy in winter 2025, a complete supply chain application with financial and operational reporting at Badger Redwood in autumn 2025, and a publishing platform and three AI agents across ten workflows at Value-N-Action Consulting in summer 2026.',
-    'The through-line is less flattering than that list. The first goal I ever set for a work term was about not being able to turn pseudocode into code. I could describe a solution accurately and then stall at writing it. The fourth-term version of the same goal is about becoming comfortable working with AI models. Three production systems sit between those two sentences, which is the only reason the goal was able to move that far.',
-    'Section 5.0 is where the four terms are compared against each other rather than described one after another. Two of the four threads it tracks did not close cleanly. Collaboration is recorded as only partially met in Work Term 2, because my own reflection said the feedback only somewhat confirmed it. Time management was set as a goal in two separate terms and is still open.'
+    'My first coding goal focused on turning a planned solution into working code that could pass review. By the final placement, that responsibility included coordinating model outputs with email, calendar and messaging services. The work increasingly required decisions about access, failure handling and how to verify an action before treating it as complete.',
+    'Section 5.0 compares the recurring goals across all four placements. Collaboration remains partially met in Work Term 2 because the recorded feedback provides limited evidence of improvement. Time management was assessed as met in Work Term 3 and partially met in Work Term 4, when competing workstreams exposed a further challenge in allocating time around blocked dependencies.'
   ],
   marginNotes: [
     {
@@ -176,7 +176,7 @@ export const introduction: Introduction = {
     {
       anchor: 'On unmet goals',
       text:
-        'Goals that were not met are shown at the same weight as goals that were, with the reason attached rather than summarised away.'
+        'Each goal retains its recorded assessment, supported by the evidence available and an explanation of any work still required.'
     }
   ]
 };
@@ -194,7 +194,7 @@ export const interstitials: Interstitial[] = [
     after: 'wt1',
     label: 'Carried in from Work Term 1',
     text:
-      'The first placement was guided the whole way through. There was a Head of Development who walked me into the work and someone to ask whenever I was stuck. JREN was smaller and fully remote, and one of the three goals I set there was to find a technology that could benefit the firm and then put it into a project. That meant proposing the tool myself instead of being handed one.'
+      'At RAA I.T., I built an application end to end, with regular technical reviews that strengthened my implementation decisions. At JREN, I applied that experience within an existing conferencing product and the firm’s public website. I also took responsibility for evaluating a new technology and carrying the selected integration into a live project.'
   },
   {
     after: 'wt2',
@@ -221,27 +221,27 @@ export interface Conclusions {
 }
 
 export const conclusions: Conclusions = {
-  lead: 'What four terms of goal forms actually record, read in order.',
+  lead: 'The recurring goals show how my technical responsibilities grew and which working habits still need attention.',
   points: [
     {
-      heading: 'The standard for writing code rose each time the goal came back',
+      heading: 'Taking greater ownership of the software I delivered',
       body:
-        'The same goal about proficiency in code appears in Work Terms 1, 2 and 4. Work Term 3 did not set it. Read as a list, that looks like a goal that was never met. The opposite is true. In 2024 clearing it meant turning pseudocode into something that ran. In 2025 it meant contributing reviewed code to projects I had not started. In 2026 it meant ten workflows calling a model directly and a website in production. The goal came back because the bar for clearing it kept moving up.'
+        'Coding proficiency appears as a formal goal in Work Terms 1, 2 and 4, with a broader scope each time. At RAA I.T., I delivered an application with authentication, customer records and live support. At JREN, I integrated changes into an existing conferencing product. By Value-N-Action, I was responsible for a full-stack publishing platform and ten AI workflows whose outputs needed to be checked before they triggered business actions. The progression was towards greater responsibility for how the whole system behaved.'
     },
     {
-      heading: 'I stopped asking first and started investigating first',
+      heading: 'Investigating problems before escalating them',
       body:
-        'Work Term 3 records this in its own reflection. Instead of seeking immediate assistance, I now approach a problem systematically, break it down and consider the potential causes before I raise it. That is a change in behaviour rather than a skill acquired, which is why it survived into the next term and into work nobody could have answered for me.'
+        'My Work Term 3 reflection records a more systematic approach to debugging. I began breaking problems into smaller parts and examining possible causes before asking for assistance. That made it easier to distinguish what I understood from what still needed investigation and to bring a more focused question to the team. I carried that approach into the integration and verification work at Value-N-Action.'
     },
     {
-      heading: 'Building from a written specification, not just wiring up a library',
+      heading: 'Verifying security-sensitive behaviour against a specification',
       body:
-        'For three terms, most of my work was wiring together libraries somebody else had written. The fourth term was the first time I had to build something from a written specification instead. The clearest case was checking that an incoming WhatsApp message really came from the messaging service it claimed to come from. That check needs a standard signing routine, and the tool I was working inside offered no way to do it, so I wrote the routine myself from the published specification and tested it against thousands of cases before I let it guard anything. Reading a specification and building to it is now part of what I can do.'
+        'At Value-N-Action, an incoming messaging request could lead to actions involving a calendar or mailbox. I implemented the provider’s signature verification from its published specification and checked it against thousands of generated cases. The wider pre-deployment suite also exercised workflow code, message routing and email delivery. This work strengthened my ability to turn a documented requirement into an implementation with repeatable evidence that it behaved correctly.'
     },
     {
-      heading: 'Time management is the goal I am still carrying',
+      heading: 'Prioritising work around blocked dependencies',
       body:
-        'I set it in Work Term 3. I set it again in Work Term 4, with the word Further in front of an otherwise identical sentence. That word is my own admission that the third term had not closed it. The evidence is about three weeks where a third workstream sat blocked and I kept checking on it instead of moving my hours to the two projects I could finish. Section 5.4 records the goal as partially met. That is the honest result, and it is what I take into my final term.'
+        'Daily priorities and work tracking helped me meet the time-management goal at Badger Redwood. Value-N-Action introduced three concurrent workstreams, including one that remained blocked for about three weeks. I spent too much time checking that dependency while other work could move forward. Weekly reporting made the imbalance visible. Section 5.4 retains the partial assessment because I still need to allocate effort more deliberately when progress depends on someone else.'
     }
   ]
 };
@@ -295,7 +295,7 @@ export const terms: Term[] = [
     datesShort: 'May to Sep 2024',
     role: 'Software Development & Cybersecurity Intern',
     location: 'Salford, United Kingdom (remote)',
-    beat: 'A first internship, guided the whole way, and one system built end to end.',
+    beat: 'An end-to-end customer support platform with protected records and live messaging.',
     isLatest: false,
     plate: 'term1',
     plateAlt:
@@ -309,7 +309,7 @@ export const terms: Term[] = [
       description:
         'An IT services and research firm based in Salford. The placement itself was hosted by Cyraatek, a sister company of RAA I.T., and the day to day work was set and reviewed by the development team there.',
       computingRelevance:
-        'The work sat on a real internal product rather than a training exercise, which is where authentication, access control and data modelling stop being coursework topics. On a customer system those three decide whether one customer can see another customer record, so an error there is a security failure.',
+        'The application brought private customer records, product workflows and support conversations into the same system. Authentication and server-side role checks determined who could view those records or perform administrative actions. Relational modelling preserved the connections between customers and their support history, while WebSockets supported live conversations within that context.',
       facts: [
         { label: 'Team and reporting', value: 'Reported to the Head of Development' },
         { label: 'Schedule', value: '35 hours per week, fully remote' },
@@ -320,7 +320,7 @@ export const terms: Term[] = [
       overview:
         'I developed a customer management and support application end to end with FastAPI, SQLAlchemy and PostgreSQL. It linked customer records, product management and live support, with bcrypt password hashing, expiring JWTs and server-side role checks to restrict customer data access and administrative actions. I consolidated scattered support chats into searchable customer histories with live WebSocket messaging, so administrators could see recurring issues and resume earlier conversations with their context. Product workflows included record creation, updates and image handling, alongside bulk customer operations.',
       unique:
-        'It was my first internship and I had no working picture of what a developer actually does all day. Being given one system to build, and a supervisor who explained the reasoning instead of just correcting the code, is the reason the three terms after it were possible.',
+        'This was my first opportunity to take responsibility for an application end to end. Regular reviews with the Head of Development connected implementation choices to their consequences for access control, customer data and support workflows. That feedback helped me develop a more deliberate approach to designing and reviewing software.',
       skills: [
         'REST API design',
         'Relational data modelling',
@@ -339,13 +339,13 @@ export const terms: Term[] = [
           code: 'CIS*2430',
           title: 'Object Oriented Programming',
           relation:
-            'The customer and product models were classes before they were tables, and SQLAlchemy is an object relational mapper, so the schema was designed by designing the objects.'
+            'Object-oriented modelling informed the customer and product entities, their relationships and the SQLAlchemy mappings used to persist them in the database.'
         },
         {
           code: 'CIS*3210',
           title: 'Computer Networks',
           relation:
-            'The support chat holds a WebSocket open for the length of a conversation, which is a different connection model from the request and response the rest of the API runs on.'
+            'Live support used persistent WebSocket connections alongside the API’s request-response operations, connecting network concepts to message delivery and conversation state.'
         }
       ]
     },
@@ -355,9 +355,9 @@ export const terms: Term[] = [
         title: 'Improve the technical aspect of writing code',
         state: 'met',
         target:
-          'In my own words at the time, while I am fairly conversant and good at pseudo-code, I tend to struggle a bit when it comes to actually writing code. The plan was code reviews with my supervisor acting as a mentor, plus contributing to open source for hands-on experience. Success meant regularly producing functional, efficient code that passed review and met the project criteria on time.',
+          'Develop confidence translating a planned solution into working code. I planned to use supervisor-led code reviews and open-source contributions for practice, with progress demonstrated by code that passed review and met the project requirements on time.',
         outcome:
-          'Met. I successfully improved my technical coding skills by actively engaging in code previews with a mentor and contributing to open-source projects. I have made significant improvement as my code now consistently meets project criteria, passes reviews, and I have received positive feedback from my supervisor.',
+          'Regular code reviews and open-source contributions gave me practice turning proposed solutions into implementations. My code increasingly met project requirements and passed review, and my supervisor’s feedback supported the improvement recorded for this goal.',
         evidence: 'Weekly check-ins with the Head of Development, plus an extra meeting in any week that needed one.'
       },
       {
@@ -367,7 +367,7 @@ export const terms: Term[] = [
         target:
           'Improve my capacity to think outside the box while solving problems, and learn more about the various libraries and functions available to me.',
         outcome:
-          'Met. By constantly experimenting with new tools and problem-solving techniques, I was able to successfully improve my capacity for creative thinking as well as my ability to use a variety of libraries and functions.'
+          'Experimenting with tools, libraries and alternative approaches broadened the solutions I could consider when a problem was unfamiliar. I became more comfortable evaluating an approach and adapting it to the task.'
       },
       {
         ref: '4.3',
@@ -376,7 +376,7 @@ export const terms: Term[] = [
         target:
           'Collaborate effectively with colleagues, communicate clearly and contribute positively to the team.',
         outcome:
-          'Met. I successfully improved my teamwork skills by actively participating in team meetings. A positive atmosphere with colleagues and supervisor confirmed my enhanced ability to communicate and contribute effectively.'
+          'Participating in team meetings and discussing my work with colleagues and my supervisor helped me communicate more clearly and contribute more effectively. The recorded feedback supported a met assessment.'
       }
     ],
     acknowledgments: [
@@ -384,13 +384,13 @@ export const terms: Term[] = [
         name: 'Solomon Adeleke',
         role: 'Head of Development, direct supervisor',
         note:
-          'Walked me through everything on my first ever internship and made an entirely unfamiliar setting feel manageable. He still checks in to ask how I am doing.'
+          'Provided close technical guidance during my first placement, explained the reasoning behind code-review feedback and continued to support my development after the term.'
       },
       {
         name: 'Mr. Akin',
         role: 'Owner, RAA I.T. and Cyraatek',
         note:
-          'Backed the placement in the same spirit, and made the first term somewhere a beginner could ask an obvious question without paying for it.'
+          'Supported the placement and created an environment where I could ask questions, discuss implementation choices and learn from the development team.'
       }
     ]
   },
@@ -403,7 +403,7 @@ export const terms: Term[] = [
     datesShort: 'Jan to May 2025',
     role: 'Software Development Intern',
     location: 'Calgary, Alberta (remote)',
-    beat: 'A smaller remote team, where choosing the tool was part of the job.',
+    beat: 'Conferencing features that restored missed messages, alongside improvements to website reach and performance.',
     isLatest: false,
     plate: 'term2',
     plateAlt:
@@ -417,7 +417,7 @@ export const terms: Term[] = [
       description:
         'An energy services firm in Calgary, which describes what it offers as Value Added Services. Its software includes the public-facing website and Chilink, the conferencing application it runs in-house.',
       computingRelevance:
-        'The firm is not a software company, so its software is maintained by whoever is in a position to maintain it. Front-end feature work, hosting administration and database access all sat inside the same role, and a slow page was a business problem in the same week rather than a ticket for next quarter.',
+        'JREN’s software supported both its public presence and live conferencing. The placement connected React feature development with asynchronous API calls, database integration and hosting administration. Chat recovery required maintaining useful conversation state through interrupted connections, while website performance, browser compatibility and search visibility affected how prospective clients found and used the company’s services.',
       facts: [
         { label: 'Reporting', value: 'Reported to the Director' },
         { label: 'Arrangement', value: 'Remote, with the final week on site in Calgary' },
@@ -428,7 +428,7 @@ export const terms: Term[] = [
       overview:
         'I developed features for Chilink, JREN’s live conferencing application, working with its React front end and MariaDB integration. One example was chat recovery using asynchronous calls, allowing users who lost connection to retrieve missed messages and resume conversations without duplicates. I also improved performance and cross-browser behaviour on the public website and optimized consulting pages for search engines and AI-powered search. These changes increased organic visits and helped the company’s site rank higher. Working with a distributed team, I contributed to sprint planning, code reviews and application releases.',
       unique:
-        'One of the three goals I set was to find a technology that could benefit JREN and then put it into a project. Nobody handed me a tool to evaluate. Deciding what was worth introducing, and then being the person responsible for making it work in a live application, was new.',
+        'The conferencing work made the effect of an implementation decision visible to users. Recovering a dropped connection needed to restore missed messages and allow the conversation to continue without duplicates. I also took responsibility for evaluating a new tool and integrating it into a live project, carrying the decision through implementation and review.',
       skills: [
         'Front-end feature development',
         'Web performance and cross-browser work',
@@ -448,13 +448,13 @@ export const terms: Term[] = [
           code: 'CIS*2520',
           title: 'Data Structures',
           relation:
-            'Reasoning about the cost of the client-side work behind the pages I was asked to speed up, rather than guessing at what was slow.'
+            'Understanding the cost of client-side operations helped me reason about page performance and the work performed around asynchronous API responses.'
         },
         {
           code: 'CIS*3110',
           title: 'Operating Systems',
           relation:
-            'The month spent learning cPanel and hosting administration, where the site is a set of processes, file permissions and services on a shared host rather than only the code in the pages.'
+            'Hosting administration through cPanel connected the website to the processes, file permissions and services required to keep an application available.'
         }
       ]
     },
@@ -466,7 +466,7 @@ export const terms: Term[] = [
         target:
           'Keep improving how I write code, through review with my technical supervisor and by contributing to live projects rather than practice ones.',
         outcome:
-          'Met. I improved my coding skills by reviewing code with my technical supervisor and contributing to a few projects. This hands-on experience improved my ability to write functional and efficient code.'
+          'Code review with my technical supervisor and contributions to live projects strengthened my ability to implement and refine working software. Applying the feedback across several tasks helped me make more consistent implementation decisions.'
       },
       {
         ref: '4.2',
@@ -475,9 +475,9 @@ export const terms: Term[] = [
         target:
           'Take part in team meetings, code reviews and brainstorming sessions, and look for confirmation in the feedback from coworkers and supervisors.',
         outcome:
-          'Partially met. By participating in team meetings, code reviews, and brainstorming sessions, I enhanced my collaboration skills within a cross-functional team. Some positive feedback from coworkers and supervisors somewhat confirmed my growth in this area.',
+          'I contributed to meetings, code reviews and brainstorming with the team. Some feedback from coworkers and supervisors indicated improvement, but the reflection provided limited evidence of consistent progress across the term. The assessment therefore remains partially met.',
         evidence:
-          'Recorded as partially met rather than met because of the hedge in my own reflection. Feedback that somewhat confirmed growth is not confirmation of it.'
+          'The original reflection describes feedback as only somewhat confirming improvement, so the evidence supports the recorded partial assessment.'
       },
       {
         ref: '4.3',
@@ -486,7 +486,7 @@ export const terms: Term[] = [
         target:
           'Research tools and frameworks that could help the firm, and integrate at least one new tool or technology into a project.',
         outcome:
-          'Met. I researched new tools, and frameworks to see which technologies could benefit JRENenergy software. During this search, I successfully integrated a new tool into a project, thereby improving its performance.'
+          'I evaluated tools and frameworks against JREN’s software needs and integrated a selected tool into a live project. The implementation improved the project’s performance and completed the goal of carrying an evaluation through to practical use.'
       }
     ],
     acknowledgments: [
@@ -494,7 +494,7 @@ export const terms: Term[] = [
         name: 'The JREN Energy team',
         role: 'Colleagues and supervisors',
         note:
-          'The whole team, and the firm around it, carried this term. No one person is named here because the support was general rather than owed to a single desk.'
+          'The team supported my work through technical discussions, code reviews and collaboration across a distributed working environment.'
       }
     ]
   },
@@ -507,7 +507,7 @@ export const terms: Term[] = [
     datesShort: 'Sep to Dec 2025',
     role: 'Application Developer Intern',
     location: 'Mississauga, Ontario (remote)',
-    beat: 'A complete supply chain application, with operational reporting and tests across the stack.',
+    beat: 'Replacing spreadsheet tracking with a full-stack supply chain and financial reporting application.',
     isLatest: false,
     plate: 'term3',
     plateAlt:
@@ -521,7 +521,7 @@ export const terms: Term[] = [
       description:
         'A supply chain technology firm in Mississauga. The product I worked on is a supply chain management application used by clients of the firm.',
       computingRelevance:
-        'Most of the engineering in supply chain software is the problem of showing a client their own data in a form they can act on today. That put dashboard and visualisation work directly alongside back-end data work in one role, and made tests the only practical way to know a change had not quietly broken a view somebody was relying on.',
+        'Replacing spreadsheets required a consistent record of financial, supplier and customer activity that could support day-to-day decisions. The application connected data modelling and Python reporting with React and TypeScript dashboards for budgets, deliveries and outstanding balances. Unit and integration tests helped verify that changes across the stack preserved the information clients relied on.',
       facts: [
         { label: 'Reporting', value: 'Reported to the Products Technology Lead' },
         { label: 'Schedule', value: '40 hours per week, fully remote' },
@@ -551,13 +551,13 @@ export const terms: Term[] = [
           code: 'CIS*3750',
           title: 'System Analysis and Design in Applications',
           relation:
-            'Working inside an application whose requirements arrived as client behaviour, and deciding what a dashboard needed to show before deciding how to draw it.'
+            'Client workflows informed the application requirements, data relationships and reporting views, including which information teams needed to compare budgets, track deliveries and follow up on balances.'
         },
         {
           code: 'CIS*2750',
           title: 'Software Systems Development and Integration',
           relation:
-            'Features that had to fit an application already in front of clients, built across the front end and the back end together, with the tests and the version control part of delivering them rather than steps after them.'
+            'Delivering the application required the React interface, Python backend and reporting logic to work together. Unit and integration tests supported changes across those boundaries.'
         }
       ]
     },
@@ -569,7 +569,7 @@ export const terms: Term[] = [
         target:
           'Take on the harder debugging and integration work rather than routing around it, and work each problem through before escalating it.',
         outcome:
-          'Met. Working on more difficult debugging and integration tasks has helped me improve my critical thinking skills when problem solving. Instead of seeking immediate assistance, I now approach challenges in a more systematic manner, breaking them down and considering potential causes.'
+          'More demanding debugging and integration work helped me develop a systematic approach to unfamiliar problems. I began breaking each issue into smaller parts and examining possible causes before escalating it, bringing a clearer account of the problem when I needed assistance.'
       },
       {
         ref: '4.2',
@@ -578,16 +578,16 @@ export const terms: Term[] = [
         target:
           'Balance multiple project tasks and meet deadlines consistently. Set while noting that time management was not necessarily an issue, which is worth reading against the fourth term.',
         outcome:
-          'Met. Setting clearer daily priorities and keeping better track of my work allowed me to manage projects more effectively and stay on top of deadlines without feeling rushed, giving me more time to focus on quality and professionalism.'
+          'Setting daily priorities and tracking work more consistently helped me meet deadlines while allowing time to review the quality of what I delivered. This approach supported a met assessment during the term.'
       },
       {
         ref: '4.3',
         title: 'Improve my technological skills with version control, documentation and integration frameworks',
         state: 'met',
         target:
-          'Become familiar with the tools the team used every day: version control, documentation systems and integration frameworks.',
+          'Become more proficient with the team’s version control, documentation practices and integration tools through regular use in project work.',
         outcome:
-          'Met. Regular use of version control helped me better understand how changes are managed and tracked, while paying more attention to documentation improved how I record and explain my work.'
+          'Regular use of version control improved my understanding of how changes were tracked and reviewed. More deliberate documentation also helped me record implementation decisions and explain my work to others.'
       }
     ],
     acknowledgments: [
@@ -595,7 +595,7 @@ export const terms: Term[] = [
         name: 'The Badger Redwood team',
         role: 'Colleagues and supervisors',
         note:
-          'The team and the firm supported the whole term. No one person is named here, for the same reason as the term before it.'
+          'The team supported the application’s development through shared planning, review and discussion of the client workflows it needed to serve.'
       }
     ]
   },
@@ -608,7 +608,7 @@ export const terms: Term[] = [
     datesShort: 'May to Sep 2026',
     role: 'AI Infrastructure & Software Engineering Intern',
     location: 'Toronto, Ontario (remote)',
-    beat: 'Three workstreams at once, and systems whose job is to call a model and then constrain it.',
+    beat: 'Three self-hosted AI agents coordinating scheduling, research and social drafts across ten workflows.',
     isLatest: true,
     plate: 'term4',
     plateAlt:
@@ -622,7 +622,7 @@ export const terms: Term[] = [
       description:
         'A boutique consulting firm specialising in innovation and value creation, helping clients advance projects towards successful commercialisation and bridging science and business. Clients are served in both English and French.',
       computingRelevance:
-        'A consulting firm this size has no platform team, so anything built for it has to keep running without someone watching it. That pushed the term towards the work that keeps a system up rather than towards new features. Pages had to load quickly, images had to be handled properly, the site had to deploy cleanly, and the agents had to fail quietly and carry on when a service they depend on does not answer.',
+        'The AI platform connected model reasoning with email, calendar, research and messaging services. The engineering challenge was to turn a request into an appropriate proposal, apply permissions and approval rules, and verify the outcome of any action. I built failure paths that identified the affected request and prepared an owner notification while unaffected requests continued. Failed email delivery retained its prior action state, so an unsuccessful send could not be reported as completed. This made error visibility and recovery part of the workflow design alongside conversation context, structured outputs and human oversight.',
       facts: [
         { label: 'Reporting', value: 'Reported to the direct supervisor and the Founder and Innovation Principal' },
         { label: 'Term', value: '16 weeks, 40 hours per week' }
@@ -632,7 +632,7 @@ export const terms: Term[] = [
       overview:
         'I automated meeting coordination, research and social drafting with three self-hosted AI agents across ten n8n workflows. The platform gave the founder a central place to act on requests from multiple inboxes and approve outgoing work. Its scheduler checked calendar availability and proposed meeting times, the researcher produced sourced answers and saved selected findings to Drive, and the marketing agent prepared social drafts for review. I also delivered the firm’s full-stack publishing and client intake platform, with one dashboard for multilingual content, the project portfolio and consulting inquiries. Before deployment, I built a test suite that ran actual workflow code, checked message routing and email delivery, and verified webhook signatures against thousands of generated cases.',
       unique:
-        'Two things here were new to me. Every WhatsApp message to the scheduler has to be proved genuine before it is acted on. The tool it runs inside gave me no way to run that check, so I wrote the check myself from the published specification. The second was a choice. I put plain rules after the language model, so wording a user typed by hand passes through as it is. The model can propose text. It cannot rewrite what a person already wrote.',
+        'I separated model-generated suggestions from the rules that controlled permission and delivery. The founder’s edited text passed through unchanged, and actions requiring approval stayed under her control. Incoming messaging requests also needed verified signatures before they could reach those workflows. I implemented that check from the provider’s specification and verified it against thousands of generated cases.',
       skills: [
         'Systems integration across many services at once',
         'Security-conscious backend work',
@@ -659,19 +659,19 @@ export const terms: Term[] = [
           code: 'CIS*2750',
           title: 'Software Systems Development and Integration',
           relation:
-            'Very little of the platform is my own code running on its own. It calls out to two mailboxes, a calendar, a messaging service and a language model, and the work is in getting them to agree with each other.'
+            'The agent workflows integrated mailboxes, calendar availability, persistent state and messaging with model-generated responses. Each service introduced its own inputs, failure cases and confirmation requirements.'
         },
         {
           code: 'CIS*3210',
           title: 'Computer Networks',
           relation:
-            'An incoming WhatsApp message has to be shown to have come from the messaging service before anything acts on it. That is a question about the request itself rather than about what it says.'
+            'Webhook verification established whether an incoming request came from the messaging provider before the workflow could act on its contents.'
         },
         {
           code: 'CIS*3490',
           title: 'Analysis and Design of Computer Algorithms',
           relation:
-            'The security check was an algorithm I had to build step by step from a written description, then prove correct on a large set of generated inputs. Working from the description rather than from a library is what the course asks for.'
+            'Implementing the provider’s documented signature check required careful translation of the specification into code and repeatable verification against thousands of generated inputs.'
         }
       ]
     },
@@ -683,7 +683,7 @@ export const terms: Term[] = [
         target:
           'Carry the coding goal forward from the earlier terms, and extend it to working with AI models directly rather than through tooling that hides them.',
         outcome:
-          'This work term gave me more room to write code than any of the previous three, and most of it involved AI models directly. Building the three agents meant calling the model myself rather than leaning on a ready-made block, which made me learn how prompts, structured output and model choice actually work instead of treating the model as a black box. Shipping the company website alongside that, front end and back end, kept me writing ordinary application code at the same time. I am noticeably more comfortable with both than I was in May, though I would still like more practice writing prompts that hold up when the input is messy.',
+          'Building three agents required me to work directly with model requests, prompts and structured outputs, then connect the responses to business workflows. I became more deliberate about what the model could propose, which decisions needed explicit rules and how to check the result. Delivering the publishing platform alongside the agents extended that work across frontend and backend development. I made clear progress while identifying prompt reliability under ambiguous or messy input as an area for further practice.',
         evidence:
           'Ten workflows across three agents. The company website and its admin console are both live.'
       },
@@ -694,7 +694,7 @@ export const terms: Term[] = [
         target:
           'Take on problems where the answer is not available to look up, and work them out by debugging and reading specifications rather than by substituting a library.',
         outcome:
-          'The hardest problem this term was proving that an incoming message came from the service it claimed to come from. The tool I was working in had no way to run that check. So I built the check from its published specification and tested it against thousands of generated cases before I was willing to let it guard access to a calendar and a mailbox. Working through that, and through smaller problems like splitting long replies without ever breaking a link, changed how I approach an unfamiliar problem. I now read the specification first and build up from something I can verify, rather than searching for an existing solution to copy. I am more confident than I was, mostly because I have seen that I can get to a correct answer slowly when there is no shortcut available.'
+          'A central challenge was verifying messaging requests before allowing them to reach calendar and mailbox workflows. I implemented the provider’s signature check from its published specification and tested it against thousands of generated cases. Other integration problems, including splitting long replies while preserving links, required the same attention to exact behaviour. Working through these cases strengthened my confidence in reading a requirement closely, isolating the part that needed verification and building repeatable checks around it.'
       },
       {
         ref: '4.3',
@@ -703,7 +703,7 @@ export const terms: Term[] = [
         target:
           'Carried over from Work Term 3. The goal text is the third-term goal almost word for word, with the single word Further added in front of it.',
         outcome:
-          'I set this goal again because I did not finish with it last term, and I have not finished with it this term either. Running the website, the agent platform and a third client workstream at the same time was manageable while all three were moving, but for about three weeks one of them was blocked waiting on a plan and an email address I did not control, and I handled that badly. I kept checking in on the blocked work instead of committing the time to the two projects that were unblocked. Weekly reporting helped me see where the time was actually going, and the work still shipped, but balancing genuinely competing priorities is the thing I am carrying into my final term rather than something I can call finished.'
+          'The goal carried forward because balancing work became more demanding across the publishing platform, agent workflows and a third client workstream. For about three weeks, that third workstream depended on a plan and email address outside my control. I spent too much time checking its status while other tasks could have progressed. Weekly reporting helped me recognise the imbalance, and the work was delivered, but my allocation of effort around external dependencies still needed improvement. The goal remains partially met.'
       }
     ],
     acknowledgments: [
@@ -711,7 +711,7 @@ export const terms: Term[] = [
         name: 'Mr. Ochuba and Dr Nadia Al-Banna',
         role: 'Direct supervisor, and Founder and Innovation Principal',
         note:
-          'Between them they made this a term where I never hesitated to raise a problem with either of them. Problems got raised early rather than sat on, and that is most of the reason the hard parts of the term got solved at all.'
+          'Their accessibility and feedback made it easier to raise technical problems and dependencies early, clarify priorities and work through difficult integration decisions.'
       }
     ]
   }
@@ -734,19 +734,19 @@ export interface GoalThread {
 export const threads: GoalThread[] = [
   {
     ref: '5.1',
-    title: 'Writing code that works, not just pseudocode',
+    title: 'From planned solutions to reviewed implementations',
     cells: [
       {
         termId: 'wt1',
         state: 'met',
-        note: 'The original goal named the gap outright. Good at pseudo-code, struggling to write the code.'
+        note: 'Developing the ability to translate a planned solution into code that met requirements and passed review.'
       },
-      { termId: 'wt2', state: 'met', note: 'Restated as continuously improving proficiency in developing code.' },
+      { termId: 'wt2', state: 'met', note: 'Applying supervisor feedback while contributing reviewed code to live projects.' },
       { termId: 'wt3', state: 'na', note: 'Not set as a goal this term.' },
-      { termId: 'wt4', state: 'met', note: 'The same goal again, now extended to working with AI models.' }
+      { termId: 'wt4', state: 'met', note: 'Extending implementation skills to model requests, structured outputs and controlled agent workflows.' }
     ],
     arc:
-      'The same goal comes back in Work Terms 1, 2 and 4, and each time it asked more than the time before. The repetition shows the standard rising rather than the goal failing.'
+      'Coding proficiency was assessed as met in each term where it was set. Its scope expanded from implementing reviewed application code to integrating model outputs with services and explicit workflow controls.'
   },
   {
     ref: '5.2',
@@ -755,34 +755,34 @@ export const threads: GoalThread[] = [
       {
         termId: 'wt1',
         state: 'met',
-        note: 'Framed generically as thinking outside the box and learning more libraries and functions.'
+        note: 'Broadening the approaches, libraries and functions available when solving an unfamiliar problem.'
       },
       { termId: 'wt2', state: 'na', note: 'Not set as a goal this term.' },
       {
         termId: 'wt3',
         state: 'met',
-        note: 'Sharpened to complex debugging and integration. The reflection records no longer asking for help first.'
+        note: 'Breaking debugging and integration problems into smaller parts and examining possible causes before escalating.'
       },
       {
         termId: 'wt4',
         state: 'met',
-        note: 'Confidence on hard problems, shown by building a security check from its written specification.'
+        note: 'Implementing and verifying a messaging-provider signature check from its published specification.'
       }
     ],
     arc:
-      'The wording gets more specific every time this thread appears, from creative thinking in the first term to a named debugging practice by the third and a security check built from a written specification by the fourth.'
+      'The evidence becomes more specific across the terms, progressing from exploring alternative approaches to systematic debugging and specification-based verification.'
   },
   {
     ref: '5.3',
     title: 'Teamwork and collaboration',
     cells: [
-      { termId: 'wt1', state: 'met', note: 'Teamwork in an office setting, and the reflection is clear.' },
-      { termId: 'wt2', state: 'partial', note: 'The reflection says the feedback only somewhat confirmed the growth.' },
+      { termId: 'wt1', state: 'met', note: 'Improved communication and contribution through team meetings and supervisor feedback.' },
+      { termId: 'wt2', state: 'partial', note: 'Participation increased, while the recorded feedback provided limited evidence of consistent improvement.' },
       { termId: 'wt3', state: 'na', note: 'Not set as a goal this term.' },
       { termId: 'wt4', state: 'na', note: 'Not set as a goal this term.' }
     ],
     arc:
-      'Collaboration stops appearing as a goal after Work Term 2. The partial mark comes from the way I worded my own reflection, not from anyone else judging the work.'
+      'Collaboration was assessed as met in Work Term 1 and partially met in Work Term 2. The latter reflects the limited evidence in my recorded feedback. It was not set as a formal goal in the later terms.'
   },
   {
     ref: '5.4',
@@ -793,16 +793,16 @@ export const threads: GoalThread[] = [
       {
         termId: 'wt3',
         state: 'met',
-        note: 'Introduced as a goal, while noting that time management was not necessarily an issue.'
+        note: 'Daily priorities and more consistent work tracking supported delivery against deadlines.'
       },
       {
         termId: 'wt4',
         state: 'partial',
-        note: 'Further in front of the same sentence again, against about three weeks of a blocked third workstream.'
+        note: 'Three concurrent workstreams exposed difficulty reallocating effort during a dependency blocked for about three weeks.'
       }
     ],
     arc:
-      'The clearest carry-forward in the whole portfolio. Work Term 3 introduced it while calling it not necessarily an issue, and Work Term 4 repeated the sentence almost word for word and added Further, which is my own marker that it was not finished.'
+      'The goal was met in Work Term 3 and reassessed as partially met in Work Term 4. The later placement introduced competing workstreams and blocked dependencies that required more deliberate prioritisation.'
   }
 ];
 
