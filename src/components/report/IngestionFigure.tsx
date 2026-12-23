@@ -31,7 +31,7 @@ export function IngestionFigure() {
      scrollable-region-focusable at 390px. */
   return (
     <div tabIndex={0} className="overflow-x-auto sm:overflow-x-visible">
-      <svg viewBox="0 0 760 300" className="h-auto w-[47.5rem] max-w-none sm:w-full" role="img" aria-label="Architecture of the Work Term 4 agent platform. Four inbound channels on the left, Gmail, Zoho IMAP, Twilio WhatsApp and a chat webhook, all feed a single router. The router keeps a sticky session in Postgres recording the last agent per sender, so a follow-up message reaches whichever agent the user was last talking to. The router dispatches to three agents: a scheduler agent of seven workflows, a researcher agent of one workflow and a marketing agent of two workflows, ten in total. Their outputs go to Google Calendar, Google Drive, Google Sheets and WhatsApp.">
+      <svg viewBox="0 0 760 300" className="h-auto w-[47.5rem] max-w-none sm:w-full" role="img" aria-label="Architecture of the Work Term 4 agent platform. Four inbound channels on the left, Gmail, Zoho IMAP, Twilio WhatsApp and a chat webhook, all feed a single router. The router records each sender’s most recent agent in a Postgres database, so a follow-up message reaches the same agent and continues the conversation. The router dispatches to three agents: a scheduler agent of seven workflows, a researcher agent of one workflow and a marketing agent of two workflows, ten in total. Their outputs go to Google Calendar, Google Drive, Google Sheets and WhatsApp.">
         <defs>
           <marker id="wtr-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
             <path d="M0 0L10 5L0 10z" fill="var(--ink-3)" />
@@ -69,7 +69,7 @@ export function IngestionFigure() {
           Router
         </text>
         <text x="237" y="132" textAnchor="middle" fill="#b9bfc6" style={{ fontSize: 10, fontFamily: 'var(--font-plex-mono)' }}>
-          sticky session
+          remembers agent
         </text>
 
         {/* the session store the router reads and writes */}
@@ -137,7 +137,7 @@ export function IngestionFigure() {
         {/* footnote rule and note */}
         <line x1="8" y1="248" x2="752" y2="248" stroke="var(--rule-2)" strokeWidth="1" />
         <text x="8" y="268" fill="var(--ink-3)" style={{ fontSize: 11, fontFamily: 'var(--font-plex-sans)' }}>
-          The session is sticky per sender, so a follow-up message reaches whichever agent the user was last talking to rather than being re-routed.
+          The router remembers which agent each person last used, keeping follow-up messages with that agent.
         </text>
         <text x="8" y="285" fill="var(--ink-3)" style={{ fontSize: 11, fontFamily: 'var(--font-plex-sans)' }}>
           Ten workflows in total. The scheduler agent, marked in accent, is seven of them.

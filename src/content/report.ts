@@ -309,7 +309,7 @@ export const terms: Term[] = [
       description:
         'An IT services and research firm based in Salford. The placement itself was hosted by Cyraatek, a sister company of RAA I.T., and the day to day work was set and reviewed by the development team there.',
       computingRelevance:
-        'The application brought private customer records, product workflows and support conversations into the same system. Authentication and server-side role checks determined who could view those records or perform administrative actions. Relational modelling preserved the connections between customers and their support history, while WebSockets supported live conversations within that context.',
+        'The application brought private customer records, product management and support conversations into the same system. I used bcrypt to store password hashes rather than readable passwords, expiring JWTs to limit how long a sign-in remained valid, and server-side role checks to restrict access to customer data and administrative actions. The database linked each customer to their support history, while WebSockets delivered live messages within those conversations.',
       facts: [
         { label: 'Team and reporting', value: 'Reported to the Head of Development' },
         { label: 'Schedule', value: '35 hours per week, fully remote' },
@@ -326,7 +326,7 @@ export const terms: Term[] = [
         'Relational data modelling',
         'Password hashing, JWT sessions and role-based access control',
         'Real-time messaging over WebSockets',
-        'Working to code review'
+        'Applying code-review feedback'
       ],
       stack: [
         { name: 'FastAPI', slug: 'fastapi' },
@@ -339,13 +339,13 @@ export const terms: Term[] = [
           code: 'CIS*2430',
           title: 'Object Oriented Programming',
           relation:
-            'Object-oriented modelling informed the customer and product entities, their relationships and the SQLAlchemy mappings used to persist them in the database.'
+            'Object-oriented modelling helped me represent customers and products in code and define their relationships. SQLAlchemy connected those representations to records stored in the database.'
         },
         {
           code: 'CIS*3210',
           title: 'Computer Networks',
           relation:
-            'Live support used persistent WebSocket connections alongside the API’s request-response operations, connecting network concepts to message delivery and conversation state.'
+            'WebSockets kept a connection open so support messages could arrive immediately. The application’s API handled requests such as retrieving customer records, connecting network concepts to both live messaging and access to stored information.'
         }
       ]
     },
@@ -417,7 +417,7 @@ export const terms: Term[] = [
       description:
         'An energy services firm in Calgary, which describes what it offers as Value Added Services. Its software includes the public-facing website and Chilink, the conferencing application it runs in-house.',
       computingRelevance:
-        'JREN’s software supported both its public presence and live conferencing. The placement connected React feature development with asynchronous API calls, database integration and hosting administration. Chat recovery required maintaining useful conversation state through interrupted connections, while website performance, browser compatibility and search visibility affected how prospective clients found and used the company’s services.',
+        'JREN’s software supported both its public presence and live conferencing. I worked across the React interface, API calls, database integration and website hosting. In Chilink, asynchronous calls retrieved messages missed during a dropped connection so users could resume the conversation without duplicates. Website performance, browser compatibility and search visibility affected how prospective clients found and used the company’s services.',
       facts: [
         { label: 'Reporting', value: 'Reported to the Director' },
         { label: 'Arrangement', value: 'Remote, with the final week on site in Calgary' },
@@ -521,7 +521,7 @@ export const terms: Term[] = [
       description:
         'A supply chain technology firm in Mississauga. The product I worked on is a supply chain management application used by clients of the firm.',
       computingRelevance:
-        'Replacing spreadsheets required a consistent record of financial, supplier and customer activity that could support day-to-day decisions. The application connected data modelling and Python reporting with React and TypeScript dashboards for budgets, deliveries and outstanding balances. Unit and integration tests helped verify that changes across the stack preserved the information clients relied on.',
+        'Replacing spreadsheets meant bringing financial, supplier and customer records into a system that supported day-to-day decisions. I structured the stored data and wrote Python reporting logic, then presented the results through React and TypeScript dashboards for budgets, deliveries and outstanding balances. Unit tests checked individual functions, while integration tests checked how the interface and backend worked together, helping protect the accuracy of the information clients relied on.',
       facts: [
         { label: 'Reporting', value: 'Reported to the Products Technology Lead' },
         { label: 'Schedule', value: '40 hours per week, fully remote' },
@@ -532,7 +532,7 @@ export const terms: Term[] = [
       overview:
         'I independently designed, built and tested a full-stack supply chain management application using React, TypeScript and Python. It replaced manual spreadsheet tracking with a view of purchases, deliveries and cash flows. Reporting dashboards brought financial, supplier and customer records together so teams could compare spending against fiscal budgets, trace delivery delays and plan purchases. Customer account reporting showed payments received and outstanding balances, helping finance prioritize collections and see how much the business was projected to receive. I maintained unit and integration tests across both sides of the application and worked through Agile sprints and remote standups with a distributed team.',
       unique:
-        'Owning the application end to end meant connecting the client’s daily operating decisions to the data model, reporting logic and interface. A dashboard had to help someone compare actual spending with a budget or trace an outstanding payment. Writing tests on both sides became part of delivering that application.',
+        'Owning the application end to end meant deciding how information was stored, how reports calculated their figures and how clients used the results. A dashboard had to help someone compare actual spending with a budget or trace an outstanding payment. I tested both the reporting logic and the interface so changes could be checked before clients relied on them.',
       skills: [
         'End-to-end application development',
         'Financial and operational reporting dashboards',
@@ -576,7 +576,7 @@ export const terms: Term[] = [
         title: 'Work on time management by balancing multiple tasks and meeting deadlines',
         state: 'met',
         target:
-          'Balance multiple project tasks and meet deadlines consistently. Set while noting that time management was not necessarily an issue, which is worth reading against the fourth term.',
+          'Balance multiple project tasks, set daily priorities and meet deadlines consistently while allowing time to review the work.',
         outcome:
           'Setting daily priorities and tracking work more consistently helped me meet deadlines while allowing time to review the quality of what I delivered. This approach supported a met assessment during the term.'
       },
@@ -683,7 +683,7 @@ export const terms: Term[] = [
         target:
           'Carry the coding goal forward from the earlier terms, and extend it to working with AI models directly rather than through tooling that hides them.',
         outcome:
-          'Building three agents required me to work directly with model requests, prompts and structured outputs, then connect the responses to business workflows. I became more deliberate about what the model could propose, which decisions needed explicit rules and how to check the result. Delivering the publishing platform alongside the agents extended that work across frontend and backend development. I made clear progress while identifying prompt reliability under ambiguous or messy input as an area for further practice.',
+          'Building three agents required me to write the instructions sent to the AI models and handle their responses in a format the workflows could check and use. I became more deliberate about what an agent could propose, which actions required approval and how to verify the result. Delivering the publishing platform alongside the agents extended that work across the user interface and backend services. I made clear progress while identifying responses to unclear or incomplete requests as an area for further testing and refinement.',
         evidence:
           'Ten workflows across three agents. The company website and its admin console are both live.'
       },
@@ -694,14 +694,14 @@ export const terms: Term[] = [
         target:
           'Take on problems where the answer is not available to look up, and work them out by debugging and reading specifications rather than by substituting a library.',
         outcome:
-          'A central challenge was verifying messaging requests before allowing them to reach calendar and mailbox workflows. I implemented the provider’s signature check from its published specification and tested it against thousands of generated cases. Other integration problems, including splitting long replies while preserving links, required the same attention to exact behaviour. Working through these cases strengthened my confidence in reading a requirement closely, isolating the part that needed verification and building repeatable checks around it.'
+          'A central challenge was checking that incoming messaging requests genuinely came from the provider before they could trigger calendar or email actions. I implemented its signature check from the published specification and tested it against thousands of generated cases. I also handled integration problems such as splitting long replies without breaking their links. Working through these cases strengthened my ability to turn a requirement into working code and repeatable tests that checked its behaviour.'
       },
       {
         ref: '4.3',
         title: 'Further work on time management by balancing multiple project tasks and meeting deadlines',
         state: 'partial',
         target:
-          'Carried over from Work Term 3. The goal text is the third-term goal almost word for word, with the single word Further added in front of it.',
+          'Continue the Work Term 3 goal of balancing project tasks and meeting deadlines, now across several concurrent projects.',
         outcome:
           'The goal carried forward because balancing work became more demanding across the publishing platform, agent workflows and a third client workstream. For about three weeks, that third workstream depended on a plan and email address outside my control. I spent too much time checking its status while other tasks could have progressed. Weekly reporting helped me recognise the imbalance, and the work was delivered, but my allocation of effort around external dependencies still needed improvement. The goal remains partially met.'
       }
