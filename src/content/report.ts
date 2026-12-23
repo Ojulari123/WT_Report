@@ -3,9 +3,9 @@
  * directly from a source document: the placement letters, the offer letters, the
  * university goal forms and the monthly and weekly reports.
  *
- * One thing in this file still wants a check: the related coursework, whose course codes
- * come from the student's own resume coursework list and have not been read off the
- * transcript.
+ * Course names and codes were checked against the University of Guelph calendar.
+ * Completion of CIS*4150, CIS*4300 and CIS*3090 was confirmed by the student.
+ * Coursework connections are retrospective and can include study after a placement.
  */
 
 import type { PlateKey } from '@/lib/plates';
@@ -445,10 +445,10 @@ export const terms: Term[] = [
       ],
       coursework: [
         {
-          code: 'CIS*2520',
-          title: 'Data Structures',
+          code: 'CIS*4300',
+          title: 'Human Computer Interaction',
           relation:
-            'Understanding the cost of client-side operations helped me reason about page performance and the work performed around asynchronous API responses.'
+            'Connects interface design and evaluation to Chilink’s chat-recovery experience and the website’s cross-browser behaviour, especially whether users can resume a conversation and find the information they need.'
         },
         {
           code: 'CIS*3110',
@@ -548,16 +548,16 @@ export const terms: Term[] = [
       ],
       coursework: [
         {
-          code: 'CIS*3750',
-          title: 'System Analysis and Design in Applications',
+          code: 'CIS*4150',
+          title: 'Software Reliability and Testing',
           relation:
-            'Client workflows informed the application requirements, data relationships and reporting views, including which information teams needed to compare budgets, track deliveries and follow up on balances.'
+            'Provides a systematic basis for test design and regression checks across the application, including how changes to reporting logic affect the data shown in the dashboards.'
         },
         {
-          code: 'CIS*2750',
-          title: 'Software Systems Development and Integration',
+          code: 'CIS*4300',
+          title: 'Human Computer Interaction',
           relation:
-            'Delivering the application required the React interface, Python backend and reporting logic to work together. Unit and integration tests supported changes across those boundaries.'
+            'Connects dashboard design to the decisions clients need to make, such as comparing spending with budgets, tracing delayed deliveries and finding outstanding balances.'
         }
       ]
     },
@@ -622,7 +622,7 @@ export const terms: Term[] = [
       description:
         'A boutique consulting firm specialising in innovation and value creation, helping clients advance projects towards successful commercialisation and bridging science and business. Clients are served in both English and French.',
       computingRelevance:
-        'The AI platform connected model reasoning with email, calendar, research and messaging services. The engineering challenge was to turn a request into an appropriate proposal, apply permissions and approval rules, and verify the outcome of any action. I built failure paths that identified the affected request and prepared an owner notification while unaffected requests continued. Failed email delivery retained its prior action state, so an unsuccessful send could not be reported as completed. This made error visibility and recovery part of the workflow design alongside conversation context, structured outputs and human oversight.',
+        'Building the agents meant connecting language models to the services the founder used every day, including email, calendars and messaging. I implemented rules for when an agent could act, when it needed approval and how to keep the person informed. Error handling identified the email or task that failed and prepared a clear notification, while the remaining requests continued. The workflow checked whether an email had actually been sent before marking it complete, giving the founder a reliable view of what was finished and what needed follow-up. This combined AI integration with access control, software testing and recovery across services.',
       facts: [
         { label: 'Reporting', value: 'Reported to the direct supervisor and the Founder and Innovation Principal' },
         { label: 'Term', value: '16 weeks, 40 hours per week' }
@@ -656,22 +656,22 @@ export const terms: Term[] = [
       ],
       coursework: [
         {
+          code: 'CIS*4150',
+          title: 'Software Reliability and Testing',
+          relation:
+            'Connects systematic test design to the pre-deployment suite I built for workflow behaviour, message routing, email delivery and webhook verification. It also helps me evaluate how the agents handle failed or unexpected inputs.'
+        },
+        {
           code: 'CIS*2750',
           title: 'Software Systems Development and Integration',
           relation:
-            'The agent workflows integrated mailboxes, calendar availability, persistent state and messaging with model-generated responses. Each service introduced its own inputs, failure cases and confirmation requirements.'
+            'The agent workflows brought mailboxes, calendar availability, saved conversation context and messaging together with model-generated responses. Each service introduced its own inputs, failure cases and confirmation requirements.'
         },
         {
-          code: 'CIS*3210',
-          title: 'Computer Networks',
+          code: 'CIS*4300',
+          title: 'Human Computer Interaction',
           relation:
-            'Webhook verification established whether an incoming request came from the messaging provider before the workflow could act on its contents.'
-        },
-        {
-          code: 'CIS*3490',
-          title: 'Analysis and Design of Computer Algorithms',
-          relation:
-            'Implementing the provider’s documented signature check required careful translation of the specification into code and repeatable verification against thousands of generated inputs.'
+            'Provides methods for evaluating how people use the assistants, including whether proposed actions, approval requests and failure messages make the next step clear to the founder.'
         }
       ]
     },

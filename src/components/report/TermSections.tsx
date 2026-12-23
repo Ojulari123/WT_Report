@@ -29,7 +29,7 @@ export function TermSections({ term }: TermSectionsProps) {
           otherwise sit between two chapters attaches to the top of this one. */}
       {carriedIn && (
         <aside className="border-y border-rule bg-plate px-6 py-7 sm:px-10 sm:py-8">
-          <div className="max-w-[38rem]">
+          <div className="w-full">
             <p className="field-label">{carriedIn.label}</p>
             <p className="mt-2.5 text-[1.0625rem] leading-[1.7] text-ink sm:text-[1.125rem]">
               {carriedIn.text}
@@ -93,7 +93,7 @@ export function TermSections({ term }: TermSectionsProps) {
         <SectionHead id="sec-3" num="3.0" title="Role and Project" sub={`${term.role}. ${term.project}`} />
 
         <div className="mt-7">
-          <p className="measure-wide text-[1.125rem] leading-[1.7] text-ink">{term.job.overview}</p>
+          <p className="w-full text-[1.125rem] leading-[1.7] text-ink">{term.job.overview}</p>
           <div className="mt-7 border-l-2 border-seal pl-5">
             <p className="field-label">What made it unusual</p>
             <p className="measure-wide mt-2 text-[1.0625rem] leading-[1.72] text-ink-2">
