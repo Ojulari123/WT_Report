@@ -163,7 +163,7 @@ export const introduction: Introduction = {
   lead:
     'I arrived at Guelph very young, took a first internship at nineteen with no real idea what I was doing, and four work terms later the systems I write run in production.',
   body: [
-    'The four terms in order: a Customer Management and Support System for RAA I.T. over the summer of 2024, maintenance and feature work on the JREN Energy public website and its Chilink conferencing application through the winter of 2025, the independent design, implementation and testing of a supply chain management application at Badger Redwood in the autumn of 2025, and then a production website and a ten-workflow AI agent platform at Value-N-Action Consulting in the summer of 2026.',
+    'Across the four terms, I delivered a protected customer support application at RAA I.T. in summer 2024, conferencing features and website improvements at JREN Energy in winter 2025, a complete supply chain application with financial and operational reporting at Badger Redwood in autumn 2025, and a publishing platform and three AI agents across ten workflows at Value-N-Action Consulting in summer 2026.',
     'The through-line is less flattering than that list. The first goal I ever set for a work term was about not being able to turn pseudocode into code. I could describe a solution accurately and then stall at writing it. The fourth-term version of the same goal is about becoming comfortable working with AI models. Three production systems sit between those two sentences, which is the only reason the goal was able to move that far.',
     'Section 5.0 is where the four terms are compared against each other rather than described one after another. Two of the four threads it tracks did not close cleanly. Collaboration is recorded as only partially met in Work Term 2, because my own reflection said the feedback only somewhat confirmed it. Time management was set as a goal in two separate terms and is still open.'
   ],
@@ -206,7 +206,7 @@ export const interstitials: Interstitial[] = [
     after: 'wt3',
     label: 'Carried in from Work Term 3',
     text:
-      'Badger Redwood was one codebase and one queue of work. Value-N-Action was three concurrent workstreams, and the work changed in kind as well as in volume. Instead of writing application code end to end, I was building systems whose job is to call a language model and then constrain what comes back out of it.'
+      'At Badger Redwood I owned a supply chain application end to end. Value-N-Action extended that ownership across a publishing platform and three AI agents. I had to keep ordinary application workflows reliable while defining what the agents could propose and what required the founder’s approval.'
   }
 ];
 
@@ -507,7 +507,7 @@ export const terms: Term[] = [
     datesShort: 'Sep to Dec 2025',
     role: 'Application Developer Intern',
     location: 'Mississauga, Ontario (remote)',
-    beat: 'Full-stack features of my own, and the first term where I wrote the tests.',
+    beat: 'A complete supply chain application, with operational reporting and tests across the stack.',
     isLatest: false,
     plate: 'term3',
     plateAlt:
