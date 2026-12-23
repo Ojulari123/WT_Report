@@ -163,7 +163,7 @@ export const introduction: Introduction = {
   lead:
     'I arrived at Guelph very young, took a first internship at nineteen with no real idea what I was doing, and four work terms later the systems I write run in production.',
   body: [
-    'The four terms in order: a Customer Management and Support System for RAA I.T. over the summer of 2024, maintenance and feature work on the JREN Energy public website and its Chilink conferencing application through the winter of 2025, full-stack features and tests on a supply chain management application at Badger Redwood in the autumn of 2025, and then a production website and a ten-workflow AI agent platform at Value-N-Action Consulting in the summer of 2026.',
+    'The four terms in order: a Customer Management and Support System for RAA I.T. over the summer of 2024, maintenance and feature work on the JREN Energy public website and its Chilink conferencing application through the winter of 2025, the independent design, implementation and testing of a supply chain management application at Badger Redwood in the autumn of 2025, and then a production website and a ten-workflow AI agent platform at Value-N-Action Consulting in the summer of 2026.',
     'The through-line is less flattering than that list. The first goal I ever set for a work term was about not being able to turn pseudocode into code. I could describe a solution accurately and then stall at writing it. The fourth-term version of the same goal is about becoming comfortable working with AI models. Three production systems sit between those two sentences, which is the only reason the goal was able to move that far.',
     'Section 5.0 is where the four terms are compared against each other rather than described one after another. Two of the four threads it tracks did not close cleanly. Collaboration is recorded as only partially met in Work Term 2, because my own reflection said the feedback only somewhat confirmed it. Time management was set as a goal in two separate terms and is still open.'
   ],
@@ -200,7 +200,7 @@ export const interstitials: Interstitial[] = [
     after: 'wt2',
     label: 'Carried in from Work Term 2',
     text:
-      'At JREN I mostly kept existing things working. That meant the public website, and features inside a conferencing application other people had built. Badger Redwood gave me full-stack features of my own, rotating between the front end and the back end, and expected unit and integration tests on both sides. Writing the tests was the part that was genuinely new.'
+      'At JREN I shipped conferencing features and improved how users found and experienced the public website. At Badger Redwood I took ownership of a complete supply chain application, connecting the data model, reporting and interface. Unit and integration tests on both sides became part of delivering the system.'
   },
   {
     after: 'wt3',
@@ -265,22 +265,22 @@ export const appendix: Appendix = {
     {
       term: 'Work Term 1',
       focus:
-        'Built a Customer Management and Support System for RAA I.T., covering authentication, role-based access, product workflows and a real-time chat channel.'
+        'Delivered RAA I.T.’s customer support application end to end, with protected customer records, product workflows, searchable support histories and real-time WebSocket chat.'
     },
     {
       term: 'Work Term 2',
       focus:
-        'Maintained and optimised the JREN Energy website and shipped features and fixes inside Chilink, the conferencing application the firm runs in-house.'
+        'Shipped Chilink features including asynchronous chat recovery, and improved JREN’s website performance and search visibility, increasing organic visits and search rankings.'
     },
     {
       term: 'Work Term 3',
       focus:
-        'Implemented full-stack features, dashboards and both unit and integration tests for a supply chain management application at Badger Redwood.'
+        'Independently built and tested a full-stack supply chain application at Badger Redwood, replacing spreadsheet tracking with purchasing, delivery, financial and customer account reporting.'
     },
     {
       term: 'Work Term 4',
       focus:
-        'Shipped the Value-N-Action website to production and built an AI agent platform of ten workflows across three agents.'
+        'Delivered Value-N-Action’s publishing and client intake platform, and three self-hosted AI agents across ten workflows with approval controls and pre-deployment verification.'
     }
   ]
 };
@@ -293,7 +293,7 @@ export const terms: Term[] = [
     season: '2024 Summer',
     dates: 'May to September 2024',
     datesShort: 'May to Sep 2024',
-    role: 'Intern Software Developer',
+    role: 'Software Development & Cybersecurity Intern',
     location: 'Salford, United Kingdom (remote)',
     beat: 'A first internship, guided the whole way, and one system built end to end.',
     isLatest: false,
@@ -318,13 +318,13 @@ export const terms: Term[] = [
     },
     job: {
       overview:
-        'I developed a Customer Management and Support System to streamline how the firm handled its customers and its products. I built the user authentication and the role-based access control that sat over it, and a real-time chat channel over WebSockets so support conversations happened inside the system rather than beside it. I designed the product management workflows behind all of that, including the CRUD operations and the image handling. On the administrative side I enabled bulk customer management and dynamic conversation tracking, so an administrator could act on many records at once and follow a conversation as it moved.',
+        'I developed a customer management and support application end to end with FastAPI, SQLAlchemy and PostgreSQL. It linked customer records, product management and live support, with bcrypt password hashing, expiring JWTs and server-side role checks to restrict customer data access and administrative actions. I consolidated scattered support chats into searchable customer histories with live WebSocket messaging, so administrators could see recurring issues and resume earlier conversations with their context. Product workflows included record creation, updates and image handling, alongside bulk customer operations.',
       unique:
         'It was my first internship and I had no working picture of what a developer actually does all day. Being given one system to build, and a supervisor who explained the reasoning instead of just correcting the code, is the reason the three terms after it were possible.',
       skills: [
         'REST API design',
         'Relational data modelling',
-        'Authentication and access control',
+        'Password hashing, JWT sessions and role-based access control',
         'Real-time messaging over WebSockets',
         'Working to code review'
       ],
@@ -426,7 +426,7 @@ export const terms: Term[] = [
     },
     job: {
       overview:
-        'I maintained and optimised the public-facing website, improving page performance, resolving bugs and making sure it behaved the same way across browsers. Alongside that I developed features and fixes for Chilink, the core conferencing application, which runs React on the front end against a MariaDB database. The team was distributed and worked in an Agile cycle, so I contributed to sprint planning, code reviews and version-controlled releases. My monthly log records the progression through the term. January was spent learning cPanel and web hosting administration, February went deeper into JavaScript with asynchronous operations and optimising API calls, and by March I was shipping consistent updates to Chilink.',
+        'I developed features for Chilink, JREN’s live conferencing application, working with its React front end and MariaDB integration. One example was chat recovery using asynchronous calls, allowing users who lost connection to retrieve missed messages and resume conversations without duplicates. I also improved performance and cross-browser behaviour on the public website and optimized consulting pages for search engines and AI-powered search. These changes increased organic visits and helped the company’s site rank higher. Working with a distributed team, I contributed to sprint planning, code reviews and application releases.',
       unique:
         'One of the three goals I set was to find a technology that could benefit JREN and then put it into a project. Nobody handed me a tool to evaluate. Deciding what was worth introducing, and then being the person responsible for making it work in a live application, was new.',
       skills: [
@@ -530,12 +530,12 @@ export const terms: Term[] = [
     },
     job: {
       overview:
-        'I implemented and maintained full-stack features for a supply chain management application, working in React, TypeScript and Python and rotating between front-end and back-end responsibilities. On the front end I built responsive UI components and interactive dashboards to visualise client supply chain data. I wrote and maintained unit and integration tests across both ends. The role also covered troubleshooting technical issues, code reviews, documentation and version control, and I took part in Agile sprints and remote standups with a distributed team.',
+        'I independently designed, built and tested a full-stack supply chain management application using React, TypeScript and Python. It replaced manual spreadsheet tracking with a view of purchases, deliveries and cash flows. Reporting dashboards brought financial, supplier and customer records together so teams could compare spending against fiscal budgets, trace delivery delays and plan purchases. Customer account reporting showed payments received and outstanding balances, helping finance prioritize collections and see how much the business was projected to receive. I maintained unit and integration tests across both sides of the application and worked through Agile sprints and remote standups with a distributed team.',
       unique:
-        'Rotating across both ends of the same application meant I could not leave either side to somebody else. It was also the first placement where writing the tests was part of the work itself rather than something to get to afterwards.',
+        'Owning the application end to end meant connecting the client’s daily operating decisions to the data model, reporting logic and interface. A dashboard had to help someone compare actual spending with a budget or trace an outstanding payment. Writing tests on both sides became part of delivering that application.',
       skills: [
-        'Full-stack feature development',
-        'Data visualisation and dashboard design',
+        'End-to-end application development',
+        'Financial and operational reporting dashboards',
         'Unit and integration testing',
         'Systematic debugging',
         'Code review and documentation'
@@ -606,7 +606,7 @@ export const terms: Term[] = [
     season: '2026 Summer',
     dates: '18 May to 6 September 2026',
     datesShort: 'May to Sep 2026',
-    role: 'Full-Stack Developer Intern',
+    role: 'AI Infrastructure & Software Engineering Intern',
     location: 'Toronto, Ontario (remote)',
     beat: 'Three workstreams at once, and systems whose job is to call a model and then constrain it.',
     isLatest: true,
@@ -630,7 +630,7 @@ export const terms: Term[] = [
     },
     job: {
       overview:
-        'The term had two deliverables. The first was the company website. I built the front end, the back end and a password-protected admin console the firm uses to manage its own content, and the site is deployed and live. The second was an AI agent platform, which I set up and host myself. Three agents run on it, ten workflows in total. The scheduler is the largest at seven. It takes in email from two mailboxes, proposes meeting slots, sends a morning brief and an evening digest, prepares a brief before a meeting and accepts commands over WhatsApp. The slot proposal is written once and called by the workflows that need it, so none of them repeats it. The researcher agent is one workflow and the marketing agent is two.',
+        'I automated meeting coordination, research and social drafting with three self-hosted AI agents across ten n8n workflows. The platform gave the founder a central place to act on requests from multiple inboxes and approve outgoing work. Its scheduler checked calendar availability and proposed meeting times, the researcher produced sourced answers and saved selected findings to Drive, and the marketing agent prepared social drafts for review. I also delivered the firm’s full-stack publishing and client intake platform, with one dashboard for multilingual content, the project portfolio and consulting inquiries. Before deployment, I built a test suite that ran actual workflow code, checked message routing and email delivery, and verified webhook signatures against thousands of generated cases.',
       unique:
         'Two things here were new to me. Every WhatsApp message to the scheduler has to be proved genuine before it is acted on. The tool it runs inside gave me no way to run that check, so I wrote the check myself from the published specification. The second was a choice. I put plain rules after the language model, so wording a user typed by hand passes through as it is. The model can propose text. It cannot rewrite what a person already wrote.',
       skills: [
